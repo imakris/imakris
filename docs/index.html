@@ -63,16 +63,16 @@
                     <h3 id="logonomic-title">Logonomic: a desktop workspace for coding agents</h3>
                     <p class="project-meta">A Varinomics product</p>
                     <p>
-                        Logonomic organises coding sessions by Git repository so developers can read a conversation alongside the code changes and CI results. A discussion started in Codex can continue in Claude Code, or the Codex session can ask Claude Code to review a patch in a separate session. I develop the application and its core components in C++ and Qt.
+                        Logonomic is an agentic development environment with integrated code telemetry, visualisations and multi-agent orchestration. I develop the application and its core components in C++ and Qt.
                     </p>
                     <ul>
-                        <li><strong>Terminal architecture.</strong> Logonomic uses a custom <a href="https://github.com/Varinomics/vnm_terminal_surface" target="_blank" rel="noopener noreferrer">GPU-accelerated terminal renderer</a>. Terminal processes run separately from the desktop interface and communicate with it through <a href="https://github.com/imakris/sintra" target="_blank" rel="noopener noreferrer">Sintra</a>.</li>
-                        <li><strong>Terminal recovery.</strong> If the desktop interface crashes, Soter for Logonomic opens automatically with all surviving terminals. After Logonomic restarts, the terminals can be moved back with their sessions intact.</li>
-                        <li><strong>Repository and session history.</strong> A treemap shows how code is distributed across files and where local changes are concentrated. Other views show a directory&rsquo;s <a href="https://github.com/Varinomics/vnm_plot" target="_blank" rel="noopener noreferrer">line count over time</a>, activity across agent sessions and recorded token usage.</li>
-                        <li><strong>Mobile access.</strong> Logonomic Companion allows developers to answer agents, start sessions and trigger workflows from a phone. The work runs on the desktop.</li>
+                        <li><strong>Agent integration and orchestration.</strong> Integration of coding CLIs including Codex and Claude Code, with session management, communication between agents and task delegation.</li>
+                        <li><strong>Code telemetry and visualisation.</strong> Repository treemaps, line-count history, session timelines and recorded token usage, together with Git history, code review and CI integration.</li>
+                        <li><strong>Terminal and process architecture.</strong> Logonomic uses a custom <a href="https://github.com/Varinomics/vnm_terminal_surface" target="_blank" rel="noopener noreferrer">GPU-accelerated terminal renderer</a> and isolates terminal sessions from the UI process. If the interface crashes, the sessions keep running and can be reattached after it restarts.</li>
                     </ul>
+                    <p>Logonomic Companion provides mobile access to the desktop workspace and its running coding sessions.</p>
                     <div class="project-links">
-                        <p><a href="https://varinomics.com/logonomic/" target="_blank" rel="noopener noreferrer">Logonomic product page</a></p>
+                        <p>Logonomic product page</p>
                     </div>
                 </article>
 
